@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Deka Lash — Book Now (Zoca Scheduler)</title>
+    <title>Deka Lash Green Tree — Book (prod)</title>
     <style>
       :root {
         color-scheme: light;
@@ -11,7 +11,8 @@
         --muted: #475569;
         --bg: #faf7f2;
         --card: #ffffff;
-        --accent: #111111;
+        --accent: #0f766e;
+        --accent-hover: #0d5d56;
         --accent-ink: #ffffff;
       }
       * { box-sizing: border-box; }
@@ -37,14 +38,15 @@
         text-align: center;
       }
       h1 {
-        margin: 0 0 8px;
-        font-size: 28px;
+        margin: 0 0 6px;
+        font-size: 26px;
         letter-spacing: -0.01em;
       }
-      p {
+      .sub {
         margin: 0 0 28px;
         color: var(--muted);
         line-height: 1.5;
+        font-size: 15px;
       }
       .book-now {
         appearance: none;
@@ -54,43 +56,44 @@
         font-size: 16px;
         font-weight: 600;
         padding: 14px 28px;
-        border-radius: 999px;
+        border-radius: 8px;
         cursor: pointer;
         letter-spacing: 0.02em;
-        transition: transform 0.08s ease, opacity 0.15s ease;
+        transition: background 0.15s ease, transform 0.08s ease;
+        font-family: inherit;
       }
-      .book-now:hover { opacity: 0.9; }
+      .book-now:hover { background: var(--accent-hover); }
       .book-now:active { transform: translateY(1px); }
-      footer {
-        margin-top: 24px;
+      .meta {
+        margin-top: 28px;
+        padding-top: 20px;
+        border-top: 1px solid #f0ede5;
         font-size: 12px;
-        color: var(--muted);
+        color: #9a9a9a;
+        font-family: "SF Mono", ui-monospace, Menlo, monospace;
+        word-break: break-all;
+        text-align: left;
+        line-height: 1.7;
       }
-      code {
-        background: #f1f5f9;
-        padding: 2px 6px;
-        border-radius: 6px;
-        font-size: 12px;
-      }
+      .meta b { color: #6b6b6b; font-weight: 600; }
     </style>
   </head>
   <body>
     <main>
-      <h1>Deka Lash — Booking Preview</h1>
-      <p>
-        Click the button below to open the Zoca scheduler widget.
-      </p>
+      <h1>Deka Lash Green Tree</h1>
+      <p class="sub">Zoca booking widget — <b>production</b> (api.zoca.ai)</p>
       <button class="book-now" type="button">Book Now</button>
-      <footer>
-        Entity <code>1eeaad0a-a2fb-4608-9a8c-6303c3a24b6e</code> ·
-        API <code>api.mononest.dev</code>
-      </footer>
+      <div class="meta">
+        <b>entity:</b> 0a072216-613f-48bc-8cca-37da0f8b8699<br />
+        <b>api:</b> https://api.zoca.ai<br />
+        <b>script:</b> zoca-mindbody.zoca.com/scheduler.min.js
+      </div>
     </main>
 
     <script
-      src="https://zoca-mindbody.mononest.dev/scheduler.min.js"
-      data-entity-id="1eeaad0a-a2fb-4608-9a8c-6303c3a24b6e"
-      data-api-base="https://api.mononest.dev"
+      src="https://zoca-mindbody.zoca.com/scheduler.min.js"
+      data-entity-id="0a072216-613f-48bc-8cca-37da0f8b8699"
+      data-api-base="https://api.zoca.ai"
       data-attach-to=".book-now"
       async
     ></script>
